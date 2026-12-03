@@ -146,7 +146,7 @@ export function DealsHub() {
                 ]}
                 caption="Competitive analysis on six criteria. Weak discoverability is shared across the industry; the missing native feel and mixed activation are specific to Bank of America."
               />
-              <SubHeading>The name changed. The research didn’t.</SubHeading>
+              <SubHeading>Why I changed the name to Deals Hub</SubHeading>
               <Prose className="mt-4">
                 <p>
                   I started under the working name Rewards Hub. In week one, my mentor pointed out that it read like an
@@ -234,8 +234,8 @@ export function DealsHub() {
                 its own accent color.
               </p>
               <p>
-                Only activated offers need a status trail, so that path ends in tracking, where an unmatched purchase can
-                be reported.
+                I added tracking for offers that users activate. They can check whether a purchase was detected, whether
+                cash back is pending or credited, and report a missing reward if needed.
               </p>
             </Prose>
             <WideImage
@@ -298,7 +298,7 @@ export function DealsHub() {
                 label="Mid-fi screens overview"
                 caption="The mid-fi prototype used in round one, from the Accounts entry point to My Offers."
               />
-              <SubHeading>Making it feel native, not bolted on.</SubHeading>
+              <SubHeading>Adding Deals Hub to the Accounts screen</SubHeading>
               <Prose className="mt-4">
                 <p>
                   Before polishing any new screens, I rebuilt the Bank of America Accounts home screen at high fidelity,
@@ -365,7 +365,7 @@ export function DealsHub() {
                   structure.
                 </p>
               </Prose>
-              <SubHeading>A finished offer should read as a status, not a button.</SubHeading>
+              <SubHeading>Changing the activated button to a status</SubHeading>
               <Prose className="mt-4">
                 <p>
                   When I walked my mentor through the prototype, he pointed out that the activated state still looked

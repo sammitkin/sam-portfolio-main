@@ -499,7 +499,7 @@ export function Tasky() {
         to="/deals-hub"
         name="Deals Hub"
         color="bg-deals"
-        line="Show the exact card before someone pays. 5 of 5 found it in round two."
+        line="I added the eligible card to every offer. In round two, all five participants found it."
       />
     </>
   );

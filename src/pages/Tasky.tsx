@@ -166,14 +166,9 @@ export function Tasky() {
                 client’s input in a separate color, so we could see what users said versus what we were told.
               </p>
               <p>
-                From the five interviews, I learned that people were already finding work and hiring help through friends,
-                WhatsApp and Facebook, but that depended a lot on who they knew. Workers needed to understand what the work
-                involved and feel sure they would get paid. People posting work wanted someone reliable. Since most payments
-                were in cash and many homes didn’t have street numbers, trust and clear communication mattered.
-              </p>
-              <p>
-                The interviews showed that finding the right person, agreeing on the details, and finishing the work safely
-                were real problems.
+                Workers wanted to understand what the work involved and feel confident they would be paid. People posting
+                work wanted to find someone reliable. These needs helped us focus on clear work details, ways to confirm the
+                work, and a way to report problems.
               </p>
             </Prose>
             <Quote by="Person who posts work, interview">There’s no platform, there’s no place for informal work.</Quote>
@@ -381,14 +376,12 @@ export function Tasky() {
                 is finished and the worker has been paid. Each person has a clearer job, and the worker doesn’t have to
                 remember a code from an earlier screen.
               </p>
+              <p>
+                If the worker doesn’t get the code, they tap “Did not get a code?” and can still finish. The job then closes
+                as a code or payment issue, not as paid, and goes to staff. A missing code can mean the payment went wrong,
+                so the worker shouldn’t be stuck, and the app shouldn’t treat the job as paid.
+              </p>
             </Prose>
-            <Points
-              items={[
-                { title: "The poster holds the codes", body: "They give each one to the worker in person." },
-                { title: "The code comes last", body: "It appears only after the poster confirms the work is done and paid." },
-                { title: "What if the worker doesn’t get the code?", body: "The worker taps “Did not get a code?”, can still finish, and the issue goes to staff. The worker shouldn’t be stuck because the poster didn’t give a code, and a missing code can mean the payment went wrong, so the app shouldn’t treat it as paid." },
-              ]}
-            />
             <Note label="Open question, to validate" kind="hypothesis">
               We couldn’t recruit a worker for testing, so this rule was tested with posters and the client, not with
               workers. It’s the first thing I’d test next.
@@ -479,9 +472,7 @@ export function Tasky() {
               columns={2}
               items={[
                 { title: "Real-life details shaped the screens", body: "Cash, landmarks and face-to-face moments shaped the screens more than any UI pattern did." },
-                { title: "Keeping the codes, making them simpler", body: "We kept the client’s codes and made the rule easy to follow." },
                 { title: "Check a prototype by using it", body: "Clicking through like a real user found problems that structure checks missed." },
-                { title: "Be honest about limits", body: "We couldn’t recruit a worker for testing, so I documented it and recommended testing with 3 to 5 workers next." },
               ]}
             />
             <SubHeading>Where I would simplify the worker flow</SubHeading>

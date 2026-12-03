@@ -94,7 +94,7 @@ export function Tasky() {
           {
             label: "Found in testing",
             kind: "tested",
-            body: "Our first completion code confused people. One tester called it “tedious.” We kept the codes and made one simple rule: the poster holds them.",
+            body: "Our first completion code confused people. One tester called it “tedious.” We kept the codes and changed the rule: the poster holds them.",
           },
           {
             label: "Open question, to validate",
@@ -106,7 +106,7 @@ export function Tasky() {
 
       <CaseBody sections={SECTIONS} active={active}>
         {/* 1 The problem */}
-        <Section id="problem" kicker="The problem" title="Local work runs on trust, cash and word of mouth.">
+        <Section id="problem" kicker="The problem" title="How local work happens today">
           <Pad>
             <Prose className="mt-6">
               <p>
@@ -183,11 +183,11 @@ export function Tasky() {
               caption="The full affinity map: 10 clusters, then the questions to validate and the client’s decisions. Yellow notes are quotes, blue notes are observations. Click the map to zoom in."
             />
 
-            <SubHeading>Mapping the work day showed where trust breaks: outside the app.</SubHeading>
+            <SubHeading>Journey maps for workers and posters</SubHeading>
             <Prose className="mt-4">
               <p>
                 I built journey maps for workers and for posters, comparing today with the future state. Every note is
-                tagged by source: research, client or hypothesis. The riskiest moments happen away from the screen.
+                tagged by source: research, client or hypothesis. The journey maps highlighted three moments outside the app: arriving, finishing work, and getting paid.
               </p>
             </Prose>
             <Points
@@ -224,7 +224,7 @@ export function Tasky() {
         </Section>
 
         {/* 3 Scope */}
-        <Section id="scope" kicker="Scope" title="A big client vision, cut to a five-week MVP.">
+        <Section id="scope" kicker="Scope" title="How we narrowed the client’s vision to a five-week MVP">
           <Pad>
             <Prose className="mt-6">
               <p>
@@ -245,7 +245,7 @@ export function Tasky() {
                   body: <p>Our priority list tied every feature to a problem from interviews: finding work, trust, safety, and local context like cash and landmark addresses.</p>,
                 },
                 {
-                  title: "A smaller version over no version",
+                  title: "Simpler alternatives for the MVP",
                   body: <p>When the need was real but the full feature was out of scope, we designed a simpler version the prototype could show.</p>,
                 },
               ]}
@@ -309,9 +309,9 @@ export function Tasky() {
             <Points
               columns={2}
               items={[
-                { title: "Decide before you commit", body: "Each post shows pay, date, hours and the town up front. “I am interested” sends a request, not a booking, because the poster chooses." },
-                { title: "Words people already use", body: "With the client we chose “work” instead of “job” and removed contractions, since many users speak other languages." },
-                { title: "Built for cheap phones", body: "Text and icons first, large tap targets, one fixed main button, and “Listen to the details” for people who prefer to listen." },
+                { title: "Details before showing interest", body: "Each post shows pay, date, hours and the town up front. “I am interested” sends a request, not a booking, because the poster chooses." },
+                { title: "Using “work” and avoiding contractions", body: "With the client we chose “work” instead of “job” and removed contractions, since many users speak other languages." },
+                { title: "Text first, large buttons", body: "Text and icons first, large tap targets, one fixed main button, and “Listen to the details” for people who prefer to listen." },
                 { title: "Privacy for posters", body: "Workers see only the town. The exact place shows only to the chosen worker, 24 hours before the work." },
               ]}
             />
@@ -478,8 +478,8 @@ export function Tasky() {
             <Points
               columns={2}
               items={[
-                { title: "Design for the experience outside the app", body: "Cash, landmarks and face-to-face moments shaped the screens more than any UI pattern did." },
-                { title: "Security and simplicity can work together", body: "We kept the client’s codes and made the rule easy to follow." },
+                { title: "Real-life details shaped the screens", body: "Cash, landmarks and face-to-face moments shaped the screens more than any UI pattern did." },
+                { title: "Keeping the codes, making them simpler", body: "We kept the client’s codes and made the rule easy to follow." },
                 { title: "Check a prototype by using it", body: "Clicking through like a real user found problems that structure checks missed." },
                 { title: "Be honest about limits", body: "We couldn’t recruit a worker for testing, so I documented it and recommended testing with 3 to 5 workers next." },
               ]}

@@ -367,7 +367,7 @@ export function MoveEase() {
 
       <Lesson>Icon-only buttons can fail under stress. Interfaces should explain themselves without assuming calm attention.</Lesson>
 
-      <NextCase to="/frant" name="Frant" color="bg-frant" line="A rank without a reason feels arbitrary. 42 of 45 task attempts without a hint in round two." />
+      <NextCase to="/frant" name="Frant" color="bg-frant" line="Barbers can see which regulars are overdue and why. 42 of 45 task attempts without a hint in round two." />
     </>
   );
 }

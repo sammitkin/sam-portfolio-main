@@ -4,7 +4,6 @@ import {
   DesktopIndex,
   ExternalButton,
   Flow,
-  Lesson,
   Metrics,
   MobileIndex,
   More,
@@ -260,8 +259,17 @@ export function Frant() {
           </Section>
 
           {/* 2 Research */}
-          <Section id="research" kicker="Research" title="Barbers had the data. They needed to know who to text today.">
+          <Section id="research" kicker="Research" title="What I learned from the barber interviews">
             <Pad>
+              <Prose className="mt-6">
+                <p>
+                  From the six interviews, I learned that independent barbers often remember when their regular clients
+                  usually come in, but they don’t always notice when someone stops coming back. Some shop owners already
+                  had reports and client data, but that didn’t help them decide who needed attention first. I wanted Frant
+                  to make that decision easier by showing which clients were overdue, how late they were compared to their
+                  usual schedule, and why they were on the list.
+                </p>
+              </Prose>
               <Table
                 head={["App", "For lapsed clients", "Ranks by each client’s rhythm", "Says why"]}
                 rows={[
@@ -280,7 +288,7 @@ export function Frant() {
                 ]}
                 highlightLast
               />
-              <SubHeading>One journey: notice, review, reach out.</SubHeading>
+              <SubHeading>The main user flow</SubHeading>
               <Prose className="mt-4">
                 <p>
                   I mapped the core job for Andre, my primary persona, before drawing screens. Two decisions shape the
@@ -556,7 +564,7 @@ export function Frant() {
           </Section>
 
           {/* 4 Testing */}
-          <Section id="testing" kicker="Testing" title="The interface worked. The job ended at Send.">
+          <Section id="testing" kicker="Testing" title="What testing showed about updating client information">
             <Pad>
               <Metrics
                 items={[
@@ -568,8 +576,11 @@ export function Frant() {
               />
               <Prose className="mt-8 md:mt-9">
                 <p>
-                  Marking a client as contacted and logging a visit only just met their targets. People understood the
-                  buttons; once the text was sent, the job felt done.
+                  The second round went well overall: participants completed 42 of 45 task attempts without a hint. But
+                  two tasks only just met their targets: marking a client as contacted and logging a visit. After sending a
+                  message, some barbers felt the work was already done, and they didn’t think about going back to Frant.
+                  Some also said they might forget to log visits by hand. People understood the interface, but they might
+                  not keep using these features during a normal workday.
                 </p>
               </Prose>
               <Quote by="Stacey, solo hairstylist">I already texted him. In my head I’m done.</Quote>
@@ -602,7 +613,7 @@ export function Frant() {
                   ]}
                   caption="The round one fixes worked. All five used the sort label, the badges or the “Why this order?” note to explain the ranking."
                 />
-                <SubHeading>Two tasks only reached the line.</SubHeading>
+                <SubHeading>Marking contact and logging visits needed more work</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     Both asked the barber to update Frant after something had already happened outside the app. In task 5,
@@ -620,7 +631,7 @@ export function Frant() {
           </Section>
 
           {/* 5 Iteration */}
-          <Section id="iteration" kicker="Iteration" title="Ask at the moment it matters.">
+          <Section id="iteration" kicker="Iteration" title="Changes I made after the second test">
             <Pad>
               <div className="mt-4 inline-flex min-h-10 items-center rounded-full px-4 shadow-[inset_0_0_0_2px_var(--color-ink)] md:mt-[18px]">
                 <Evidence kind="hypothesis" className="text-[14px]">
@@ -638,13 +649,13 @@ export function Frant() {
               <More label="More on the iteration">
                 <Prose>
                   <p>
-                    Instead of more explanation on the buttons, I moved the question to the moment the barber needs it.
-                    These changes came after the last test, so they’re hypotheses for the next one.
-                  </p>
-                  <p>
-                    The “Did you send it to Mike?” sheet admits Frant can’t see the Messages app. On the booking day, Home
-                    asks “Did Mike come in?” and one tap logs the visit. After logging, the profile shows a clear result:
-                    On track, with the next expected visit. One tester, Stephanie, expected exactly this.
+                    Instead of adding more instructions, I changed when Frant asks barbers to update a client. When they
+                    come back from Messages, Frant asks whether they actually sent the text, because the prototype can’t
+                    confirm what happened in Messages. On the booking day, Frant asks whether the client came in, so the
+                    barber can log the visit in one tap. After logging, the profile shows “On track” and the next expected
+                    visit, so the barber can see the update worked. In the earlier testing, one participant, Stephanie,
+                    expected to see this kind of confirmation after logging a visit. These changes came after my last
+                    test, so they haven’t been tested yet.
                   </p>
                   <p>
                     I also added a <strong>Replied</strong> state between Contacted and Rebooked, because in both rounds
@@ -756,7 +767,6 @@ export function Frant() {
         </div>
       </div>
 
-      <Lesson>The hardest product problem was not on the screen. It started when the barber left the app.</Lesson>
 
       <NextCase to="/tasky" name="Tasky" color="bg-tasky" line="Finding local work people can trust. A client project, rated 5/5." />
     </>

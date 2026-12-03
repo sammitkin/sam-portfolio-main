@@ -5,7 +5,6 @@ import {
   ExternalButton,
   Flow,
   Glance,
-  Lesson,
   Metrics,
   MobileIndex,
   More,
@@ -150,7 +149,7 @@ export function Tasky() {
         </Section>
 
         {/* 2 Research */}
-        <Section id="research" kicker="Research" title="The problem was finding people, not a lack of them.">
+        <Section id="research" kicker="Research" title="What interviews showed about finding local work">
           <Pad>
             <Metrics
               size="m"
@@ -167,8 +166,14 @@ export function Tasky() {
                 client’s input in a separate color, so we could see what users said versus what we were told.
               </p>
               <p>
-                The pattern was clear: people do want to hire and to work. The hard part is finding someone you can trust,
-                agreeing on clear terms and making sure the pay arrives.
+                From the five interviews, I learned that people were already finding work and hiring help through friends,
+                WhatsApp and Facebook, but that depended a lot on who they knew. Workers needed to understand what the work
+                involved and feel sure they would get paid. People posting work wanted someone reliable. Since most payments
+                were in cash and many homes didn’t have street numbers, trust and clear communication mattered.
+              </p>
+              <p>
+                The interviews showed that finding the right person, agreeing on the details, and finishing the work safely
+                were real problems.
               </p>
             </Prose>
             <Quote by="Person who posts work, interview">There’s no platform, there’s no place for informal work.</Quote>
@@ -346,7 +351,7 @@ export function Tasky() {
         </Section>
 
         {/* 5 Key decision */}
-        <Section id="testing" kicker="Key decision" title="Testing showed a confusing code. We made one simple rule.">
+        <Section id="testing" kicker="Key decision" title="Why we changed the completion code">
           <DecisionPanel tint="bg-tasky-tint">
             <Prose>
               <p>
@@ -371,15 +376,17 @@ export function Tasky() {
           <Pad>
             <Prose className="mt-8">
               <p>
-                The client wanted codes for security: neither side can confirm the work alone. So instead of removing them,
-                we made them simple.
+                The client wanted to keep the codes for security, so we couldn’t just remove them. We changed the rule
+                instead: the poster holds the codes, and the completion code appears only after the poster confirms the work
+                is finished and the worker has been paid. Each person has a clearer job, and the worker doesn’t have to
+                remember a code from an earlier screen.
               </p>
             </Prose>
             <Points
               items={[
                 { title: "The poster holds the codes", body: "They give each one to the worker in person." },
                 { title: "The code comes last", body: "It appears only after the poster confirms the work is done and paid." },
-                { title: "No code, no dead end", body: "“Did not get a code?” lets the worker finish anyway and sends the issue straight to staff." },
+                { title: "What if the worker doesn’t get the code?", body: "The worker taps “Did not get a code?”, can still finish, and the issue goes to staff. The worker shouldn’t be stuck because the poster didn’t give a code, and a missing code can mean the payment went wrong, so the app shouldn’t treat it as paid." },
               ]}
             />
             <Note label="Open question, to validate" kind="hypothesis">
@@ -477,6 +484,36 @@ export function Tasky() {
                 { title: "Be honest about limits", body: "We couldn’t recruit a worker for testing, so I documented it and recommended testing with 3 to 5 workers next." },
               ]}
             />
+            <SubHeading>Where I would simplify the worker flow</SubHeading>
+            <Prose className="mt-4">
+              <p>
+                Looking back, the worker flow could be simpler. I designed about 35 screens and states, though a worker
+                doesn’t see all of them, because many are versions of the same screen for different statuses. I’d start with
+                three places:
+              </p>
+              <ul className="mt-4 list-disc space-y-3 pl-5 marker:text-ink">
+                <li>
+                  <strong>After “I am interested.”</strong> Today there’s a confirmation dialog and then a separate
+                  “Interest sent” screen. I’d try showing the explanation on the work details page and switching the status
+                  to Pending right after the tap, while still making clear that showing interest doesn’t mean getting the
+                  work.
+                </li>
+                <li>
+                  <strong>Between being selected and starting work.</strong> Instead of several status screens, one work
+                  page that updates as the date gets closer: the location when it can be revealed, then the arrival code
+                  step on site.
+                </li>
+                <li>
+                  <strong>Finishing and getting paid.</strong> Confirming the work, getting paid and entering the completion
+                  code could share fewer screens.
+                </li>
+              </ul>
+              <p className="mt-4">
+                I wouldn’t remove the arrival code, payment confirmation or the missing-code report just to shorten the
+                flow. They’re there for trust and safety. These are ideas to explore, not tested improvements: I’d test a
+                shorter flow with workers before removing anything.
+              </p>
+            </Prose>
             <SubHeading>Next time</SubHeading>
             <Points
               columns={2}
@@ -493,7 +530,6 @@ export function Tasky() {
         </Section>
       </CaseBody>
 
-      <Lesson>The riskiest moments happened away from the screen. That’s where the design had to start.</Lesson>
 
       <NextCase
         to="/deals-hub"

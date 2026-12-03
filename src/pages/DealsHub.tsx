@@ -4,7 +4,6 @@ import {
   DecisionPanel,
   Flow,
   Glance,
-  Lesson,
   Metrics,
   MobileIndex,
   More,
@@ -56,7 +55,6 @@ export function DealsHub() {
         dot="bg-deals"
         kicker="Deals Hub, an iOS feature concept for banking"
         title="Making cash-back deals easier to find, use and track."
-        lede="Show the exact card before someone pays."
         note="Student concept. Not affiliated with Bank of America."
         link={{ href: PROTOTYPE_URL, label: "Try the prototype" }}
         meta={[
@@ -169,11 +167,11 @@ export function DealsHub() {
             <Points
               columns={2}
               items={[
-                { title: "Discovery is contextual, not habitual", body: "Engagement with offers depended on the moment, not on a routine." },
-                { title: "Offer mechanics create uncertainty before action", body: "Different offer types left people unsure what would happen." },
+                { title: "Finding deals", body: "In interviews, people described checking deals depending on the situation, rather than as part of a regular routine." },
+                { title: "Understanding different offers", body: "Not every offer worked the same way, and some participants weren’t sure what they needed to do." },
                 {
-                  title: "Status visibility gaps force manual workarounds",
-                  body: "With no clear activated, pending and paid trail, engaged users built their own. One took screenshots as proof; another activated a local deal and couldn’t find it again.",
+                  title: "Tracking offers",
+                  body: "People had trouble keeping track of offers after activating them. One participant saved screenshots as proof, and another activated a local deal and couldn’t find it again.",
                 },
                 {
                   title: "Users need different levels of control",
@@ -226,17 +224,18 @@ export function DealsHub() {
         </Section>
 
         {/* 3 Design */}
-        <Section id="design" kicker="Design" title="Three offer types, one clear pattern.">
+        <Section id="design" kicker="Design" title="Designing the three offer types">
           <Pad>
             <Prose className="mt-6">
-              <p>Each offer type got its own accent color, so people can recognize the mechanic before reading any text.</p>
-            </Prose>
-            <SubHeading>One flow, three offer types.</SubHeading>
-            <Prose className="mt-4">
               <p>
-                Every offer starts in the same place, then splits by what it needs from you: activate it on a card, shop
-                through a link, or visit a local store. Only activated offers need a status trail, so that path ends in
-                tracking, where an unmatched purchase can be reported.
+                There were three types of deals, and each one worked differently. Some needed activation, some opened an
+                online store, and others were used in person. I wanted people to understand what to do before they opened
+                an offer. I kept one place to find all the deals, made the action clear for each type, and gave each type
+                its own accent color.
+              </p>
+              <p>
+                Only activated offers need a status trail, so that path ends in tracking, where an unmatched purchase can
+                be reported.
               </p>
             </Prose>
             <WideImage
@@ -320,13 +319,14 @@ export function DealsHub() {
         </Section>
 
         {/* 4 Key decision / testing */}
-        <Section id="testing" kicker="Key decision" title="One missing card detail changed the design.">
+        <Section id="testing" kicker="Key decision" title="Showing the eligible card on every offer">
           <DecisionPanel tint="bg-deals-tint">
             <Prose>
               <p>
-                In round one, the eligible card element I’d built for Activate offers like Starbucks didn’t carry over to
-                Local Deals like Chevron. One participant could see the words “eligible card” but couldn’t tell which of
-                his cards it meant. It blocked a real purchase decision, so it became the top priority for hi-fi.
+                In the first round of testing, one participant couldn’t tell which of his cards to use for a Local Deal. I
+                had shown the eligible card on Activate offers, but not on every offer type. That matters, because someone
+                could pay with the wrong card and miss the cash back. I added the exact eligible card next to the action on
+                every offer. In the second round, all five participants found the right card.
               </p>
             </Prose>
             <PhoneRow
@@ -397,13 +397,14 @@ export function DealsHub() {
         </Section>
 
         {/* 5 Reflection */}
-        <Section id="reflection" kicker="Reflection" title="Same five people, measured twice.">
+        <Section id="reflection" kicker="Reflection" title="What I learned from the second round">
           <Pad>
             <Prose className="mt-6">
               <p>
-                Reusing the same five participants across research and both test rounds let me measure whether a specific
-                change worked, instead of guessing from fresh reactions each time. The cost is familiarity bias, which I
-                name rather than ignore.
+                I tested the same five people in both rounds because I wanted to see whether my changes helped. The results
+                improved, especially when participants needed to find the right card. But they already knew the app from the
+                first round. If I continued this project, I would test the new design with people opening Deals Hub for the
+                first time.
               </p>
             </Prose>
             <SubHeading>Next steps</SubHeading>
@@ -436,7 +437,6 @@ export function DealsHub() {
         </Section>
       </CaseBody>
 
-      <Lesson>Testing the same people twice told me whether the fix worked. It also told me what it couldn’t prove.</Lesson>
 
       <Wrap className="pt-10 md:pt-12">
         <p className="max-w-[40em] text-[14px] font-medium leading-[1.5] text-graphite">

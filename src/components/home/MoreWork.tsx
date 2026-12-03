@@ -97,7 +97,7 @@ export function MoreWork() {
               Deals Hub
             </h2>
             <p className="mt-2 text-[20px] font-bold leading-[1.2] tracking-[-0.02em] md:mt-2.5 md:text-[22px]">
-              Show the exact card before someone pays.
+              Find cash-back offers, see how to use them, and track rewards.
             </p>
           </div>
           <div>

@@ -108,9 +108,9 @@ function Notes() {
   return (
     <div>
       <ol className="flex flex-col gap-[18px] lg:gap-[22px]">
-        <Note k="A" title="Late against their own rhythm.">Not a score. Weeks past each client’s usual visit.</Note>
-        <Note k="B" title="The reason, in plain words.">One tap opens it.</Note>
-        <Note k="C" title="A suggestion, not an order.">You can reach out to anyone.</Note>
+        <Note k="A" title="Late badge">Not a score. Weeks past each client’s usual visit.</Note>
+        <Note k="B" title="The reason">One tap opens it.</Note>
+        <Note k="C" title="A suggestion">You can reach out to anyone.</Note>
       </ol>
       <div className="mt-7 border-t-2 border-ink pt-[18px]">
         <Evidence className="text-[13px]">Tested with the same 5 participants</Evidence>

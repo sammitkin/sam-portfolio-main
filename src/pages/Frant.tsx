@@ -349,7 +349,7 @@ export function Frant() {
                     },
                   ]}
                 />
-                <SubHeading>One loop: see who’s overdue, reach out, track what happens.</SubHeading>
+                <SubHeading>The core loop</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     I designed one loop and kept everything else light. Frant finds regulars who are past their usual
@@ -376,7 +376,7 @@ export function Frant() {
                     },
                   ]}
                 />
-                <SubHeading>The scope grew first, then got smaller.</SubHeading>
+                <SubHeading>How the scope changed</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     My first sitemap had only three screens. My mentor said it was too narrow to read as a real product,
@@ -401,9 +401,13 @@ export function Frant() {
           </Section>
 
           {/* Branding */}
-          <Section id="branding" kicker="Branding" title="A warm, confident brand for a one-chair business.">
+          <Section id="branding" kicker="Branding" title="A brand for independent barbers">
             <Pad>
               <Prose className="mt-6">
+                <p>
+                  I wanted Frant to feel professional but still personal. It should be a tool an independent barber can
+                  trust and use between clients, without feeling like complicated business software.
+                </p>
                 <p>
                   Frant’s brand values are personal, clear, independent, effortless and confident. The lowercase wordmark
                   gives the product a professional base. The coral organic form adds warmth and is the signal people
@@ -424,9 +428,9 @@ export function Frant() {
               />
               <Points
                 items={[
-                  { title: "One accent", body: "Warm neutrals carry the interface. Coral is kept for primary actions and overdue status." },
-                  { title: "Three typefaces", body: "Instrument Sans for headings and buttons, Inter for body text, DM Mono for small labels and dates." },
-                  { title: "Readable first", body: "Black labels on coral reach 6.4:1, and colored text uses a deeper coral at 5.2:1." },
+                  { title: "Color", body: "Warm neutrals carry the interface. Coral is kept for primary actions and overdue status." },
+                  { title: "Typography", body: "Instrument Sans for headings and buttons, Inter for body text, DM Mono for small labels and dates." },
+                  { title: "Contrast", body: "Black labels on coral reach 6.4:1, and colored text uses a deeper coral at 5.2:1." },
                 ]}
               />
               <WideImage img={img("frant/kit-color", "Frant color system: brand, neutral and system colors with their uses and contrast ratios")} caption="Color: brand, neutrals and system colors, each with its job and contrast ratio." />
@@ -520,7 +524,7 @@ export function Frant() {
                   label="Lo-fi screens overview"
                   caption="The 14-screen lo-fi prototype, from onboarding to the handoff to Messages."
                 />
-                <SubHeading>1. Priority needed a reason.</SubHeading>
+                <SubHeading>1. The ranking needed a reason</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     Choosing who to contact first scored lowest, 4.0 out of 5. Everyone read 1, 2 and 3 as a rank, but
@@ -535,7 +539,7 @@ export function Frant() {
                   ]}
                   caption="I also found a flaw in my own test: Mike and James were tied in the test data, which made the order look random. I fixed the data for round two."
                 />
-                <SubHeading>2. The message had to sound like the barber.</SubHeading>
+                <SubHeading>2. The default message didn’t sound like the barber</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     All five target users said they’d rewrite the default text. Sophia, one of the testers, said it “sounds like I’m tracking
@@ -543,7 +547,7 @@ export function Frant() {
                     offers a spot this week and never mentions how long it’s been. The barber can still edit every word.
                   </p>
                 </Prose>
-                <SubHeading>3. Names over numbers.</SubHeading>
+                <SubHeading>3. Three of five preferred names first</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     I tested two Home layouts. One led with numbers: 3 overdue clients and $240 at risk. The other showed
@@ -699,7 +703,7 @@ export function Frant() {
                 ]}
               />
               <More label="Final product, reflection and how I used AI">
-                <SubHeading>22 screens, three flows and one loop.</SubHeading>
+                <SubHeading>Final screens</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     The final prototype covers the full journey from sign up to rebooking, the core retention flow, and
@@ -716,7 +720,7 @@ export function Frant() {
                   ]}
                   caption="All five testers used the open slot. Most said they wouldn’t keep a second calendar unless it synced with theirs, so Schedule stays light."
                 />
-                <SubHeading>A UI kit for the final visual language.</SubHeading>
+                <SubHeading>UI kit</SubHeading>
                 <Prose className="mt-4">
                   <p>
                     The kit has 17 color variables, 14 text styles and components for buttons, inputs, status chips,
@@ -730,8 +734,13 @@ export function Frant() {
                   img={img("frant/kit-status", "Frant UI kit status labels for each step of the retention loop")}
                   caption="Status labels mark each step of the retention loop. Some composite components were built after the hi-fi screens and aren’t in every screen yet."
                 />
-                <SubHeading>A usable screen is not the same as a used product.</SubHeading>
+                <SubHeading>What still needs testing in real use</SubHeading>
                 <Prose className="mt-4">
+                  <p>
+                    The prototype worked in short usability tests, but I still don’t know if barbers will keep updating
+                    client information during a busy work week. I need to test that with a working product, not just a
+                    prototype.
+                  </p>
                   <p>
                     Manual tracking is still the biggest risk. In a native build, the iOS message composer reports whether
                     a text was sent, so Frant could mark a client as contacted on its own. Calendar sync could log visits

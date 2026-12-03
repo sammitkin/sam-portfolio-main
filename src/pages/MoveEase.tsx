@@ -4,7 +4,6 @@ import {
   Chips,
   DecisionPanel,
   Glance,
-  Lesson,
   Metrics,
   MobileIndex,
   More,
@@ -99,7 +98,7 @@ export function MoveEase() {
 
       <CaseBody sections={SECTIONS} active={active}>
         {/* 1 Problem */}
-        <Section id="problem" kicker="Problem" title="The real work starts after the truck leaves.">
+        <Section id="problem" kicker="Problem" title="Managing all the tasks after a move">
           <Pad>
             <Prose className="mt-6">
               <p>
@@ -119,7 +118,7 @@ export function MoveEase() {
         </Section>
 
         {/* 2 Research */}
-        <Section id="research" kicker="Research" title="Four interviews, six findings.">
+        <Section id="research" kicker="Research" title="What I learned from four interviews">
           <Pad>
             <Points
               items={[
@@ -149,8 +148,16 @@ export function MoveEase() {
         </Section>
 
         {/* 3 Framing */}
-        <Section id="framing" kicker="Framing" title="Designing for one person means designing for the right person.">
+        <Section id="framing" kicker="Framing" title="Why I focused on Victoria">
           <Pad>
+            <Prose className="mt-6">
+              <p>
+                I chose Victoria as the primary persona because she struggled to keep track of administrative tasks, even
+                after a move within the same building. She needed one place to see what was left to do, what mattered most
+                and which deadlines were coming up. This helped me focus the design on task organization instead of trying
+                to solve every part of moving.
+              </p>
+            </Prose>
             <figure className="mt-8 border-t-2 border-ink pt-4">
               <p className="text-[14px] font-extrabold text-graphite md:text-[15px]">How might we</p>
               <blockquote className="mt-2 max-w-[22em] text-[26px] font-extrabold leading-[1.1] tracking-[-0.035em] md:text-[36px]">
@@ -222,7 +229,7 @@ export function MoveEase() {
         </Section>
 
         {/* 4 Design */}
-        <Section id="design" kicker="Design" title="One dashboard, three connected branches.">
+        <Section id="design" kicker="Design" title="Information architecture">
           <Pad>
             <Prose className="mt-6">
               <p>
@@ -365,7 +372,6 @@ export function MoveEase() {
         </Section>
       </CaseBody>
 
-      <Lesson>Icon-only buttons can fail under stress. Interfaces should explain themselves without assuming calm attention.</Lesson>
 
       <NextCase to="/frant" name="Frant" color="bg-frant" line="Barbers can see which regulars are overdue and why. 42 of 45 task attempts without a hint in round two." />
     </>

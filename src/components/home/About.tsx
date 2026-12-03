@@ -59,14 +59,14 @@ export function About() {
           on those problems for more people at once.
         </p>
         <p>
-          I studied product design at Designlab’s UX Academy. I design for people and small businesses: research first,
+          I graduated from Designlab’s UX Academy in November 2026. I design for people and small businesses: research first,
           then the simplest thing that works. I’m based in Los Angeles and open to on-site or hybrid roles here, as well
           as remote roles across the U.S.
         </p>
         <p>
           Off the clock I play in the Los Angeles Municipal Soccer League and lift weights. I travel a lot and try to
-          hike wherever I go: 10 U.S. national parks so far. I also graduated from music school
-          with honors, where I studied piano. I speak Russian and English.
+          hike wherever I go: 10 U.S. national parks so far. I also studied piano at music school
+          and finished with honors. I speak Russian and English.
         </p>
       </div>
 

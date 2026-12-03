@@ -653,8 +653,9 @@ export function Frant() {
                     come back from Messages, Frant asks whether they actually sent the text, because the prototype can’t
                     confirm what happened in Messages. On the booking day, Frant asks whether the client came in, so the
                     barber can log the visit in one tap. After logging, the profile shows “On track” and the next expected
-                    visit, so the barber can see the update worked. These changes came after my last test, so they haven’t
-                    been tested yet.
+                    visit, so the barber can see the update worked. In the earlier testing, one participant, Stephanie,
+                    expected to see this kind of confirmation after logging a visit. These changes came after my last
+                    test, so they haven’t been tested yet.
                   </p>
                   <p>
                     I also added a <strong>Replied</strong> state between Contacted and Rebooked, because in both rounds

@@ -93,7 +93,7 @@ export function DealsHub() {
           {
             label: "Open question, to validate",
             kind: "hypothesis",
-            body: "How long a pending reward takes is unknown. The “3–5 business days” on My Offers is a placeholder, not a researched number.",
+            body: "How long a pending reward takes is unknown. My Offers says only that timing may vary, until there are real product rules to show.",
           },
         ]}
       />
@@ -385,12 +385,12 @@ export function DealsHub() {
                   { title: "Entry point icon", body: "A small icon next to Deals Hub on the Accounts screen, for discoverability." },
                   { title: "Purchase detection copy", body: "Local Deals explain that cash back is applied automatically with the eligible card." },
                   { title: "Browser behavior", body: "Shop online offers say they open in the default browser." },
-                  { title: "Processing time guidance", body: "A pending estimate on the tracking screen, as a concept to validate." },
+                  { title: "Processing status copy", body: "My Offers explains that cash back is being processed without showing an unverified time estimate." },
                 ]}
               />
               <Note label="Open question, to validate" kind="hypothesis">
-                How long a pending reward takes to process is still unknown. The “3–5 business days” on the My Offers screen
-                is a placeholder to validate against real product rules, not a researched number.
+                How long a pending reward takes to process is still unknown, so My Offers says timing may vary instead of
+                showing a number.
               </Note>
             </More>
           </Pad>
@@ -410,7 +410,7 @@ export function DealsHub() {
             <SubHeading>Next steps</SubHeading>
             <Points
               items={[
-                { title: "Validate processing time", body: "Replace the “3–5 business days” placeholder with real product rules." },
+                { title: "Show a real processing time once the product rules are known", body: "Add a specific estimate only after confirming how long processing actually takes." },
                 { title: "Test with new people", body: "The same five participants knew the flow by round two. Fresh users would show first-time friction." },
                 { title: "Close two open questions", body: "Whether people trust the savings total, and whether offers should be personalized." },
               ]}

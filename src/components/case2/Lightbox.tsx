@@ -19,7 +19,7 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
   const touchX = useRef<number | null>(null);
   const [items, setItems] = useState<LightboxItem[]>([]);
   const [index, setIndex] = useState(0);
-  // Wide boards (maps, sitemaps) can be zoomed to full size and panned.
+  // Every image can be zoomed and panned: wide boards to full size, phone screens to their @3x detail.
   const [zoomed, setZoomed] = useState(false);
   useEffect(() => setZoomed(false), [index, items]);
 
@@ -53,7 +53,8 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
   // Fit the image to the screen by its own aspect ratio, so wide boards fill the width
   // instead of being drawn at phone-screenshot size.
   const fitSizes = item ? `min(${wide ? "100vw - 32px" : "92vw"}, calc((100dvh - 150px) * ${(item.img.width / item.img.height).toFixed(3)}))` : undefined;
-  const zoomWidth = item ? item.img.width * 2.5 : 0;
+  // Phone screens zoom to 1.5x their layout width, which the @3x file covers sharply on 2x screens.
+  const zoomWidth = item ? item.img.width * (wide ? 2.5 : 1.5) : 0;
   // Very tall boards open at reading width and scroll down, instead of shrinking to a sliver.
   const tall = wide && item.img.width / item.img.height < 0.6;
   const scroll = zoomed || tall;
@@ -94,19 +95,17 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
           <div className="flex h-full flex-col" onClick={(e) => e.target === e.currentTarget && close()}>
             <div className="flex items-center justify-between gap-4 px-4 pb-2 pt-4 md:px-8 md:pt-6">
               <p className="text-[14px] font-bold text-on-night" aria-live="polite">
-                {many ? `${index + 1} of ${items.length}` : wide ? (zoomed ? "Scroll to move around. Click to fit." : tall ? "Scroll down to see it all. Click to zoom in." : "Click the image to zoom in.") : ""}
+                {many ? `${index + 1} of ${items.length}` : (zoomed ? "Scroll to move around. Click to fit." : tall ? "Scroll down to see it all. Click to zoom in." : "Click the image to zoom in.")}
               </p>
               <div className="flex items-center gap-2">
-              {wide && (
-                <button
-                  type="button"
-                  aria-pressed={zoomed}
-                  onClick={() => setZoomed((z) => !z)}
-                  className="inline-flex min-h-11 items-center rounded-full px-[18px] text-[15px] font-extrabold text-white shadow-[inset_0_0_0_2px_currentColor] hover:text-iris"
-                >
-                  {zoomed ? "Fit to screen" : "Zoom in"}
-                </button>
-              )}
+              <button
+                type="button"
+                aria-pressed={zoomed}
+                onClick={() => setZoomed((z) => !z)}
+                className="inline-flex min-h-11 items-center rounded-full px-[18px] text-[15px] font-extrabold text-white shadow-[inset_0_0_0_2px_currentColor] hover:text-iris"
+              >
+                {zoomed ? "Fit to screen" : "Zoom in"}
+              </button>
               <button
                 ref={closeBtn}
                 type="button"
@@ -149,15 +148,15 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
                 width={item.img.width}
                 height={item.img.height}
                 decoding="async"
-                onClick={wide ? () => setZoomed((z) => !z) : undefined}
+                onClick={() => setZoomed((z) => !z)}
                 style={
                   zoomed
-                    ? { width: zoomWidth, maxWidth: "none", maxHeight: "none" }
+                    ? { width: zoomWidth, maxWidth: "none", maxHeight: "none", margin: "0 auto" }
                     : tall
                       ? { width: "min(calc(100vw - 32px), 1100px)", maxWidth: "none", maxHeight: "none", margin: "0 auto" }
                       : undefined
                 }
-                className={`pf-fade block h-auto rounded-[20px] object-contain md:rounded-[28px] ${zoomed ? "cursor-zoom-out" : tall ? "cursor-zoom-in" : `max-h-full w-auto max-w-full ${wide ? "cursor-zoom-in" : ""}`}`}
+                className={`pf-fade block h-auto rounded-[20px] object-contain md:rounded-[28px] ${zoomed ? "cursor-zoom-out" : tall ? "cursor-zoom-in" : "max-h-full w-auto max-w-full cursor-zoom-in"}`}
               />
               {many && (
                 <>

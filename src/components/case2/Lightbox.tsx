@@ -1,7 +1,7 @@
 /* Tap-to-enlarge for product screenshots. Native <dialog>: modal focus trap, Escape to close,
    background made inert by the browser. Arrow keys and swipe move within a group. */
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { SIZES, type Img } from "../../data/caseImages";
+import { type Img } from "../../data/caseImages";
 
 export type LightboxItem = { img: Img; caption?: string };
 
@@ -50,10 +50,9 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
   const item = items[index];
   const many = items.length > 1;
   const wide = !!item && item.img.width >= 700;
-  // Fit the image to the screen by its own aspect ratio, so wide boards fill the width
-  // instead of being drawn at phone-screenshot size.
-  const fitSizes = item ? `min(${wide ? "100vw - 32px" : "92vw"}, calc((100dvh - 150px) * ${(item.img.width / item.img.height).toFixed(3)}))` : undefined;
   // Phone screens zoom to 1.5x their layout width, which the @3x file covers sharply on 2x screens.
+  // The lightbox always requests the file for the zoomed size, so zooming only resizes the image
+  // and never waits for a new download.
   const zoomWidth = item ? item.img.width * (wide ? 2.5 : 1.5) : 0;
   // Very tall boards open at reading width and scroll down, instead of shrinking to a sliver.
   const tall = wide && item.img.width / item.img.height < 0.6;
@@ -143,7 +142,7 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
                 key={item.img.src}
                 src={item.img.src}
                 srcSet={item.img.srcSet}
-                sizes={item.img.srcSet ? (zoomed ? `${zoomWidth}px` : tall ? "min(100vw - 32px, 1100px)" : fitSizes ?? SIZES.lightbox) : undefined}
+                sizes={item.img.srcSet ? `${zoomWidth}px` : undefined}
                 alt={item.img.alt}
                 width={item.img.width}
                 height={item.img.height}

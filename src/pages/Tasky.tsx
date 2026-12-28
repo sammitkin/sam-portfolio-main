@@ -252,20 +252,22 @@ export function Tasky() {
                 in the backlog.
               </p>
             </Prose>
-            <Table
-              head={["The client asked for", "The need behind it", "What the MVP does instead, and why it’s enough"]}
-              rows={[
-                ["GPS check-in", "Confirm the right worker showed up, and record the start", "The worker taps “I have arrived” and enters a one-time code the poster gives them. Only the poster has the code, so a valid code means the right worker met the poster at the work."],
-                ["ID and background checks", "Know which workers can be trusted", "Staff approve every post before it goes live, and badges show trust levels as visual states. That gives trust signals without building verification. How to check ID at sign-up is the client’s Phase 2 decision."],
-                ["In-app payments", "Stop a poster from confirming the work alone or lowering the pay", "The poster pays in cash. The completion code appears only after the poster confirms the work is done and paid, so it proves both. With no code or no pay, the worker can still finish and report it to staff."],
-                ["SMS alerts", "Keep both sides informed, including people with basic phones", "In-app alerts for interest, selection, approval and status changes, which the client agreed to for the MVP. SMS stays the strongest later option for basic phones."],
-                ["Sending work straight to past workers", "Fill a job with workers the poster already knows", "The poster chooses from interested workers, with no ranking. Sending posts to past workers needs a new flow and matching, both outside the brief."],
-                ["Automatic trust scores", "Reward reliable workers", "Two-way ratings on five qualities, hidden until both sides submit. Reputation builds from patterns, so one bad day doesn’t define someone, and staff can remove an unfair rating after review."],
-                ["A desktop dashboard", "Give staff and businesses a view from a desk", "Mobile staff screens with queues for posts to approve, fees to confirm and reported issues. A business dashboard serves users we never interviewed, so it needs its own research first."],
-                ["Contractor quotes", "Cover skilled jobs", "Level 1 work, with pay agreed before the work starts. Skilled and licensed work carries liability, and a quote after a site visit doesn’t fit a flow where pay is set first."],
-              ]}
-              caption="The brief excluded payments, ID checks, GPS, messaging and matching, so the question was how to meet each need without them. Everything in the left column went into the Phase 2 list in our handoff, along with in-app messaging (designed as a concept only) and the government dashboard."
-            />
+            <More label="What we built instead of each requested feature (8 items)">
+              <Table
+                head={["The client asked for", "The need behind it", "What the MVP does instead, and why it’s enough"]}
+                rows={[
+                  ["GPS check-in", "Confirm the right worker showed up, and record the start", "The worker taps “I have arrived” and enters a one-time code the poster gives them. Only the poster has the code, so a valid code means the right worker met the poster at the work."],
+                  ["ID and background checks", "Know which workers can be trusted", "Staff approve every post before it goes live, and badges show trust levels as visual states. That gives trust signals without building verification. How to check ID at sign-up is the client’s Phase 2 decision."],
+                  ["In-app payments", "Stop a poster from confirming the work alone or lowering the pay", "The poster pays in cash. The completion code appears only after the poster confirms the work is done and paid, so it proves both. With no code or no pay, the worker can still finish and report it to staff."],
+                  ["SMS alerts", "Keep both sides informed, including people with basic phones", "In-app alerts for interest, selection, approval and status changes, which the client agreed to for the MVP. SMS stays the strongest later option for basic phones."],
+                  ["Sending work straight to past workers", "Fill a job with workers the poster already knows", "The poster chooses from interested workers, with no ranking. Sending posts to past workers needs a new flow and matching, both outside the brief."],
+                  ["Automatic trust scores", "Reward reliable workers", "Two-way ratings on five qualities, hidden until both sides submit. Reputation builds from patterns, so one bad day doesn’t define someone, and staff can remove an unfair rating after review."],
+                  ["A desktop dashboard", "Give staff and businesses a view from a desk", "Mobile staff screens with queues for posts to approve, fees to confirm and reported issues. A business dashboard serves users we never interviewed, so it needs its own research first."],
+                  ["Contractor quotes", "Cover skilled jobs", "Level 1 work, with pay agreed before the work starts. Skilled and licensed work carries liability, and a quote after a site visit doesn’t fit a flow where pay is set first."],
+                ]}
+                caption="The brief excluded payments, ID checks, GPS, messaging and matching, so the question was how to meet each need without them. Everything in the left column went into the Phase 2 list in our handoff, along with in-app messaging (designed as a concept only) and the government dashboard."
+              />
+            </More>
             <Prose className="mt-8">
               <p>
                 We reviewed these decisions with the client on weekly calls and in written feedback, so nothing was cut by

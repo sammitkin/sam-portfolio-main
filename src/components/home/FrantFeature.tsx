@@ -108,7 +108,7 @@ function Notes() {
   return (
     <div>
       <ol className="flex flex-col gap-[18px] lg:gap-[22px]">
-        <Note k="A" title="Late badge">Not a score. Weeks past each client’s usual visit.</Note>
+        <Note k="A" title="Late badge">Weeks past each client’s usual visit.</Note>
         <Note k="B" title="The reason">One tap opens it.</Note>
         <Note k="C" title="A suggestion">You can reach out to anyone.</Note>
       </ol>
@@ -133,15 +133,18 @@ export function FrantFeature() {
     <section id="frant" aria-labelledby="frant-title" className="bg-frant-tint">
       <Wrap className="pb-14 pt-12 md:pb-24 md:pt-20 lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-6 lg:pb-28 lg:pt-[104px]">
         <p className="text-[15px] font-extrabold lg:col-span-8 lg:text-[17px]">
-          <span aria-hidden="true" className="tabular-nums">01 · </span>Frant, featured case study <span className="font-semibold">· Designlab UX Academy, 2026</span>
+          <span aria-hidden="true" className="tabular-nums">01 · </span>Featured case study <span className="font-semibold">· Designlab UX Academy, 2026</span>
         </p>
         <h2
           id="frant-title"
           className="mt-[18px] max-w-[14em] text-[44px] font-extrabold leading-[0.96] tracking-[-0.055em] md:text-[64px] lg:col-span-12 lg:col-start-1 lg:row-start-2 lg:mt-7 lg:text-[clamp(64px,5.85vw,84px)] lg:leading-[0.95]"
         >
-          A rank without a reason feels arbitrary.
+          Frant
         </h2>
-        <div className="mt-4 max-w-[36em] lg:col-span-12 lg:col-start-1 lg:row-start-3 lg:mt-10 lg:grid lg:max-w-none lg:grid-cols-12 lg:items-start lg:gap-x-6">
+        <p className="mt-2 text-[22px] font-bold leading-[1.2] tracking-[-0.02em] md:mt-3 md:text-[28px] lg:col-span-12 lg:col-start-1 lg:row-start-3 lg:mt-4 lg:text-[32px]">
+          Helping barbers keep their regular clients.
+        </p>
+        <div className="mt-4 max-w-[36em] lg:col-span-12 lg:col-start-1 lg:row-start-4 lg:mt-10 lg:grid lg:max-w-none lg:grid-cols-12 lg:items-start lg:gap-x-6">
           <p className="text-[16px] font-medium leading-[1.55] lg:col-span-5 lg:text-[19px]">
             Frant helps independent barbers see which regulars are overdue and reach out in their own words.
             <span className="lg:hidden"> Solo UX/UI, 5 weeks, 6 interviews, 2 test rounds.</span>
@@ -160,7 +163,7 @@ export function FrantFeature() {
           </dl>
         </div>
 
-        <div className="mt-6 md:mt-10 md:grid md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-x-10 lg:col-span-12 lg:row-start-4 lg:mt-20 xl:col-span-10 xl:col-start-2 xl:mt-24 xl:grid-cols-[minmax(0,5fr)_minmax(0,4fr)] xl:gap-x-16">
+        <div className="mt-6 md:mt-10 md:grid md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-x-10 lg:col-span-12 lg:row-start-5 lg:mt-20 xl:col-span-10 xl:col-start-2 xl:mt-24 xl:grid-cols-[minmax(0,5fr)_minmax(0,4fr)] xl:gap-x-16">
           <div className="xl:px-5">
             <p className="mb-3.5 inline-flex min-h-[34px] items-center gap-2 rounded-full bg-ink px-3.5 text-[14px] font-bold text-white">
               <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
